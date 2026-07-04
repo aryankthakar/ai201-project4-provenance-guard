@@ -3,5 +3,3 @@
 ai201-project4-description.md
 __pycache__/
 *.pyc
-audit_log.json
-content_store.json
